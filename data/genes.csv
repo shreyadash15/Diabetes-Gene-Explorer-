@@ -1,0 +1,11 @@
+symbol,full_name,category,chromosome,summary,diabetes_relevance
+INS,Insulin,Hormone,11,Encodes insulin which regulates blood glucose.,Insulin deficiency or impaired secretion is central to diabetes biology.
+INSR,Insulin Receptor,Receptor tyrosine kinase,19,Encodes the receptor that mediates insulin signalling.,Variants can cause severe insulin resistance.
+TCF7L2,Transcription Factor 7 Like 2,Transcription factor,10,Participates in Wnt signalling and beta-cell regulation.,Common variants are strongly associated with type 2 diabetes risk.
+PPARG,Peroxisome Proliferator Activated Receptor Gamma,Nuclear receptor,3,Regulates adipocyte differentiation and insulin sensitivity.,A key regulator of insulin sensitivity.
+SLC30A8,Zinc Transporter 8,Transporter,8,Encodes a zinc transporter enriched in pancreatic beta cells.,Influences insulin granule zinc handling and secretion.
+GCK,Glucokinase,Metabolic enzyme,7,Acts as a glucose sensor in pancreatic beta cells and liver.,Variants can cause monogenic diabetes.
+KCNJ11,Potassium Inwardly Rectifying Channel Subfamily J Member 11,Ion channel,11,Encodes a subunit of the ATP-sensitive potassium channel.,Variants can impair insulin secretion.
+HNF1A,HNF1 Homeobox A,Transcription factor,12,Regulates genes involved in pancreatic and hepatic function.,Variants cause a form of maturity-onset diabetes of the young.
+HNF4A,HNF4A Nuclear Receptor,Transcription factor,20,Regulates liver and pancreatic beta-cell genes.,Variants can cause monogenic diabetes including MODY.
+IRS1,Insulin Receptor Substrate 1,Signalling adaptor,2,Encodes an adaptor protein in insulin signalling.,Variants are associated with insulin resistance and type 2 diabetes traits.
