@@ -29,6 +29,9 @@ def test_streamlit_cloud_entrypoint_loads_complete_app():
     app = AppTest.from_file(entrypoint, default_timeout=20).run()
     assert not app.exception, [exception.message for exception in app.exception]
     assert "Reports" in app.radio[0].options
+    app.radio[0].set_value("Reports").run()
+    assert not app.exception, [exception.message for exception in app.exception]
+    assert [title.value for title in app.title] == ["Scientific Reports"]
 
 
 def test_comparison_to_downloadable_report_workflow():
